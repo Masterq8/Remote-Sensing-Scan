@@ -1,0 +1,30 @@
+{
+  "scan_root": "F:/RemoteSensingData",
+  "output_csv": "./output/rs_scan_report.csv",
+  "exclude_dirs": [
+    ".git",
+    "__pycache__",
+    "venv",
+    "temp",
+    "backup"
+  ],
+  "supported_extensions": [
+    ".tif",
+    ".tiff",
+    ".img",
+    ".jp2",
+    ".hdf",
+    ".nc"
+  ],
+  "recursive": true,
+  "classification": {
+    "sar_driver_keywords": ["SAR", "SENTINEL1", "RADARSAT", "ALOS"],
+    "sar_name_keywords": ["sar", "s1", "sentinel1", "radar"],
+    "hyperspectral_band_threshold": 100,
+    "multispectral_band_min": 4,
+    "multispectral_band_max": 20,
+    "optical_name_keywords": ["optical", "landsat", "sentinel2", "planet", "gf"],
+    "mosaic_name_keywords": ["mosaic", "fusion", "pan", "pansharpen", "merge", "stitched"],
+    "mosaic_driver_keywords": ["VRT"]
+  }
+}

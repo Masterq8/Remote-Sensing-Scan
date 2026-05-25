@@ -1,0 +1,2844 @@
+{
+  "timestamp": "2026-05-23T18:07:21.676175",
+  "status": "completed",
+  "progress": 100.0,
+  "total_scanned": 13,
+  "total_identified": 13,
+  "total_skipped": 0,
+  "total_anomaly": 1323,
+  "database_path": "logs\\scan_results.db",
+  "recent_records": [
+    {
+      "file_name": "GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001-pansharpen.tiff",
+      "file_size_mb": 6763.005293,
+      "width": 20995,
+      "height": 21110,
+      "band_count": 4,
+      "resolution_x": 2.0,
+      "resolution_y": 2.0,
+      "extent_min_x": 119.46269073383671,
+      "extent_min_y": 34.43684246203014,
+      "extent_max_x": 119.93261878130417,
+      "extent_max_y": 34.827282344156366,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 17:50:52",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0483,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_HR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "HR_Optical",
+          0.7
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:2.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_HR",
+          "weight": 0.4,
+          "votes": {
+            "HR_Optical": 0.7,
+            "Sentinel2_class": 0.3
+          },
+          "reason": "HR pixel size 2.0m",
+          "evidence": {
+            "pixel_size_m": 2.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.048<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "HR_Optical": 0.7,
+        "Sentinel2_class": 0.3,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": null,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        20995,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 2.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001\\GF1_PMS2_E119.7_N34.6_20240815_L1A13524731001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001-pansharpen.tiff",
+      "file_size_mb": 6602.078543,
+      "width": 20749,
+      "height": 20852,
+      "band_count": 4,
+      "resolution_x": 2.0,
+      "resolution_y": 2.0,
+      "extent_min_x": 119.42841698687802,
+      "extent_min_y": 34.44005238967937,
+      "extent_max_x": 119.89268355649152,
+      "extent_max_y": 34.82559963311688,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 17:52:18",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0483,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_HR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "HR_Optical",
+          0.7
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:2.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_HR",
+          "weight": 0.4,
+          "votes": {
+            "HR_Optical": 0.7,
+            "Sentinel2_class": 0.3
+          },
+          "reason": "HR pixel size 2.0m",
+          "evidence": {
+            "pixel_size_m": 2.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.048<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "HR_Optical": 0.7,
+        "Sentinel2_class": 0.3,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": null,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        20749,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 2.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF1\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001\\GF1_PMS2_E119.7_N34.6_20241216_L1A13683556001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001-pansharpen.tiff",
+      "file_size_mb": 11235.930365,
+      "width": 27503,
+      "height": 26773,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.7789421947714,
+      "extent_min_y": 34.629227366767225,
+      "extent_max_x": 119.08488702686768,
+      "extent_max_y": 34.87528830141552,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 17:53:52",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27503,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001\\GF2_PMS1_E118.9_N34.7_20240802_L1A13999312001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001-pansharpen.tiff",
+      "file_size_mb": 10916.785273,
+      "width": 27124,
+      "height": 26376,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.8554933663598,
+      "extent_min_y": 34.629672768187454,
+      "extent_max_x": 119.15741168100081,
+      "extent_max_y": 34.872260561208776,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 17:56:52",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27124,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001\\GF2_PMS1_E119.0_N34.7_20240312_L1A13726331001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001-pansharpen.tiff",
+      "file_size_mb": 10990.886534,
+      "width": 27206,
+      "height": 26475,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.85323955294459,
+      "extent_min_y": 34.98646724041544,
+      "extent_max_x": 119.15743943873771,
+      "extent_max_y": 35.229988969098734,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 17:59:35",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27206,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001\\GF2_PMS1_E119.0_N35.1_20241213_L1A14312549001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001-pansharpen.tiff",
+      "file_size_mb": 10921.807791,
+      "width": 27119,
+      "height": 26393,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.90235798622084,
+      "extent_min_y": 34.80734144346677,
+      "extent_max_x": 119.20502863071631,
+      "extent_max_y": 35.0502046400679,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 18:02:26",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27119,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001\\GF2_PMS1_E119.1_N34.9_20240312_L1A13726330001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001-pansharpen.tiff",
+      "file_size_mb": 11011.295126,
+      "width": 27238,
+      "height": 26493,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.89613419834782,
+      "extent_min_y": 34.98569740759983,
+      "extent_max_x": 119.20080432154278,
+      "extent_max_y": 35.229486984953894,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 18:06:09",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27238,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001\\GF2_PMS1_E119.1_N35.1_20240103_L1A13578314001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001-pansharpen.tiff",
+      "file_size_mb": 10914.76158,
+      "width": 27120,
+      "height": 26375,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 118.94939896761328,
+      "extent_min_y": 34.98524915120012,
+      "extent_max_x": 119.25288786709018,
+      "extent_max_y": 35.22807470896348,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 18:09:38",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27120,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001\\GF2_PMS1_E119.1_N35.1_20240312_L1A13726329001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001-pansharpen.tiff",
+      "file_size_mb": 10993.332846,
+      "width": 27210,
+      "height": 26477,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 119.07380691761611,
+      "extent_min_y": 34.45204411712088,
+      "extent_max_x": 119.37660057069056,
+      "extent_max_y": 34.69604039973345,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 18:12:23",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27210,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001\\GF2_PMS1_E119.2_N34.6_20241208_L1A14299379001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001-pansharpen.tiff",
+      "file_size_mb": 10993.366297,
+      "width": 27207,
+      "height": 26480,
+      "band_count": 4,
+      "resolution_x": 1.0,
+      "resolution_y": 1.0,
+      "extent_min_x": 119.12253268668255,
+      "extent_min_y": 34.62984101181382,
+      "extent_max_x": 119.4261019698862,
+      "extent_max_y": 34.873992651475476,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-14 18:15:46",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0493,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_VHR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "VHR_Optical",
+          0.8
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:1.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_VHR",
+          "weight": 0.45,
+          "votes": {
+            "VHR_Optical": 0.8
+          },
+          "reason": "VHR pixel size 1.0m",
+          "evidence": {
+            "pixel_size_m": 1.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.049<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "VHR_Optical": 0.8,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        27207,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 1.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF2\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001\\GF2_PMS1_E119.3_N34.7_20241208_L1A14299378001-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF6_PMS_E119.0_N34.3_20241103_L1A1420510014-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014-pansharpen.tiff",
+      "file_size_mb": 45615.206121,
+      "width": 56216,
+      "height": 53177,
+      "band_count": 4,
+      "resolution_x": 2.0,
+      "resolution_y": 2.0,
+      "extent_min_x": 118.34760586235413,
+      "extent_min_y": 33.821532032179256,
+      "extent_max_x": 119.59125340433174,
+      "extent_max_y": 34.799669392749934,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-28 21:03:51",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0483,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_HR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "HR_Optical",
+          0.7
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:2.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_HR",
+          "weight": 0.4,
+          "votes": {
+            "HR_Optical": 0.7,
+            "Sentinel2_class": 0.3
+          },
+          "reason": "HR pixel size 2.0m",
+          "evidence": {
+            "pixel_size_m": 2.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.048<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "HR_Optical": 0.7,
+        "Sentinel2_class": 0.3,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        56216,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 2.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014\\GF6_PMS_E119.0_N34.3_20241103_L1A1420510014-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF6_PMS_E119.8_N35.0_20240125_L1A1420410080-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080-pansharpen.tiff",
+      "file_size_mb": 43408.921041,
+      "width": 54864,
+      "height": 51852,
+      "band_count": 4,
+      "resolution_x": 2.0,
+      "resolution_y": 2.0,
+      "extent_min_x": 119.19227526334446,
+      "extent_min_y": 34.57223791342173,
+      "extent_max_x": 120.42611767459242,
+      "extent_max_y": 35.53401790801726,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 50N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",117],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32650\"]]",
+      "created_time": "2026-04-28 16:31:17",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0483,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_HR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "HR_Optical",
+          0.7
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:2.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_HR",
+          "weight": 0.4,
+          "votes": {
+            "HR_Optical": 0.7,
+            "Sentinel2_class": 0.3
+          },
+          "reason": "HR pixel size 2.0m",
+          "evidence": {
+            "pixel_size_m": 2.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.048<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "HR_Optical": 0.7,
+        "Sentinel2_class": 0.3,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": null,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        54864,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32650,
+      "pixel_size_m": 2.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080\\GF6_PMS_E119.8_N35.0_20240125_L1A1420410080-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": null
+        }
+      ],
+      "physical_type": ""
+    },
+    {
+      "file_name": "GF6_PMS_E120.1_N34.3_20241222_L1A1420527598-pansharpen.tiff",
+      "file_path": "G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598-pansharpen.tiff",
+      "file_size_mb": 46280.410112,
+      "width": 56474,
+      "height": 53706,
+      "band_count": 4,
+      "resolution_x": 2.0,
+      "resolution_y": 2.0,
+      "extent_min_x": 119.50830159136709,
+      "extent_min_y": 33.8128037503832,
+      "extent_max_x": 120.76721524057812,
+      "extent_max_y": 34.80886815102993,
+      "projection": "PROJCS[\"WGS 84 / UTM zone 51N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32651\"]]",
+      "created_time": "2026-04-28 16:59:20",
+      "image_category": "Multispectral",
+      "product_level": "原始影像",
+      "driver_name": "GTiff",
+      "status": "OK",
+      "message": "",
+      "data_product_level": "",
+      "anomaly_flag": "分类存在歧义",
+      "confidence": 0.0483,
+      "ambiguous": true,
+      "reasoning_summary": "FUSION_PANSHARPEN | BAND_COUNT_MS | RES_HR",
+      "runner_ups": [
+        [
+          "Processed_Product",
+          1.0
+        ],
+        [
+          "Fusion_Product",
+          0.9
+        ],
+        [
+          "HR_Optical",
+          0.7
+        ]
+      ],
+      "reasons": [
+        {
+          "rule_id": "FUSION_PANSHARPEN",
+          "weight": 0.63,
+          "votes": {
+            "Fusion_Product": 0.9
+          },
+          "reason": "fusion/pansharpened: meta_fusion:['pansharp']; name_fusion:['pansharp']; hr_rgb:2.0m",
+          "evidence": {
+            "meta_hints": [
+              "pansharp"
+            ],
+            "name_hints": [
+              "pansharp"
+            ]
+          }
+        },
+        {
+          "rule_id": "BAND_COUNT_MS",
+          "weight": 0.6,
+          "votes": {
+            "Multispectral": 1.0
+          },
+          "reason": "band count 4 matches multispectral typical range",
+          "evidence": {
+            "band_count": 4,
+            "dtypes": [
+              "Float32"
+            ]
+          }
+        },
+        {
+          "rule_id": "RES_HR",
+          "weight": 0.4,
+          "votes": {
+            "HR_Optical": 0.7,
+            "Sentinel2_class": 0.3
+          },
+          "reason": "HR pixel size 2.0m",
+          "evidence": {
+            "pixel_size_m": 2.0
+          }
+        },
+        {
+          "rule_id": "OVERVIEW_PRESENT",
+          "weight": 0.35,
+          "votes": {
+            "Processed_Product": 1.0
+          },
+          "reason": "overviews present (max levels=4)",
+          "evidence": {
+            "any": true,
+            "all": true,
+            "max_levels": 4,
+            "factors": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        },
+        {
+          "rule_id": "KB_FINGERPRINT_MATCH",
+          "weight": 0.38,
+          "votes": {
+            "Sentinel1_GRD": 0.125,
+            "SAR": 0.1,
+            "SRTM": 0.1,
+            "DEM": 0.09
+          },
+          "reason": "matched 2 fingerprint(s) in KB",
+          "evidence": {
+            "matches": [
+              {
+                "product_id": "sentinel1_grd",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.125
+              },
+              {
+                "product_id": "srtm_dem",
+                "matched_fields": [
+                  "dtypes_any"
+                ],
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "warnings": [
+        "ambiguous_top1_top2:margin=0.000<min=0.15",
+        "low_confidence:0.048<min=0.35"
+      ],
+      "scores": {
+        "Multispectral": 1.0,
+        "Processed_Product": 1.0,
+        "Fusion_Product": 0.9,
+        "HR_Optical": 0.7,
+        "Sentinel2_class": 0.3,
+        "Sentinel1_GRD": 0.125,
+        "SAR": 0.1,
+        "SRTM": 0.1,
+        "DEM": 0.09
+      },
+      "data_type": "Float32",
+      "nodata_value": 0.0,
+      "compression": "",
+      "has_overviews": true,
+      "overview_factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "tiled": true,
+      "block_size": [
+        56474,
+        1
+      ],
+      "projection_name": "Transverse_Mercator",
+      "epsg": 32651,
+      "pixel_size_m": 2.0,
+      "satellite": "Sentinel-1",
+      "sensor": "多光谱",
+      "metadata_domains": {
+        "IMAGE_STRUCTURE": {
+          "INTERLEAVE": "PIXEL"
+        },
+        "DERIVED_SUBDATASETS": {
+          "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598-pansharpen.tiff",
+          "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from G:\\rs_exampe\\RS_Samples_XCS\\Original_Scenes\\GF6\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598\\GF6_PMS_E120.1_N34.3_20241222_L1A1420527598-pansharpen.tiff"
+        },
+        "": {
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "subdatasets": [],
+      "band_stats": [
+        {
+          "index": 1,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 2,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 3,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        },
+        {
+          "index": 4,
+          "data_type": "Float32",
+          "min": null,
+          "max": null,
+          "mean": null,
+          "std": null,
+          "nodata": 0.0
+        }
+      ],
+      "physical_type": ""
+    }
+  ],
+  "recent_errors": []
+}

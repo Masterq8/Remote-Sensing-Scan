@@ -1,0 +1,127 @@
+# 遥感产品指纹库 (可选外部覆盖)
+# 当此文件存在且 PyYAML 可用时,会覆盖 knowledge_base.py 中的 _DEFAULT_PRODUCTS。
+# 字段说明请参考 ProductSignature 与 _score_signature。
+
+- id: sentinel2_l1c
+  category: Multispectral
+  fingerprints:
+    band_count_in: [13, 12, 4]
+    dtypes_any: ["UInt16"]
+    pixel_size_m_any_in: [10, 20, 60]
+    metadata_keys_any: ["TILE_ID", "PROCESSING_LEVEL", "PRODUCT_URI"]
+  vote:
+    Sentinel2_L1C: 1.0
+    Multispectral: 0.6
+    L1C: 0.6
+  exclusive_with: ["SAR", "SAR_SLC"]
+
+- id: sentinel2_l2a
+  category: Multispectral
+  fingerprints:
+    band_count_in: [13, 12, 4]
+    dtypes_any: ["UInt16"]
+    pixel_size_m_any_in: [10, 20, 60]
+    metadata_value_match:
+      PROCESSING_LEVEL: "Level-2A"
+  vote:
+    Sentinel2_L2A: 1.0
+    Multispectral: 0.6
+    L2A: 0.5
+
+- id: sentinel1_grd
+  category: SAR
+  fingerprints:
+    band_count_in: [1, 2]
+    dtypes_any: ["UInt16", "Float32"]
+    pixel_size_m_range: [5, 40]
+    metadata_keys_any: ["MISSION_ID", "PRODUCT_TYPE"]
+  vote:
+    Sentinel1_GRD: 1.0
+    SAR: 0.8
+  exclusive_with: ["Multispectral", "Hyperspectral"]
+
+- id: sentinel1_slc
+  category: SAR_SLC
+  fingerprints:
+    dtypes_any: ["CFloat32", "CInt16"]
+  vote:
+    Sentinel1_SLC: 1.0
+    SAR_SLC: 1.0
+    SAR: 0.8
+
+- id: modis_mod09
+  category: Multispectral
+  fingerprints:
+    driver_in: ["HDF4", "HDF4Image", "HDF5"]
+    metadata_keys_any: ["HDFEOSVersion"]
+    subdataset_pattern: "MOD09|MYD09|sur_refl"
+    projection_is_sinusoidal: true
+  vote:
+    MODIS_MOD09: 1.0
+    MODIS_class: 0.8
+    Multispectral: 0.4
+
+- id: modis_mod11_lst
+  category: Thermal
+  fingerprints:
+    metadata_keys_any: ["HDFEOSVersion"]
+    subdataset_pattern: "MOD11|MYD11|LST_Day|LST_Night"
+  vote:
+    MODIS_LST: 1.0
+    Thermal_LST: 0.8
+    MODIS_class: 0.6
+
+- id: landsat_8_9_oli
+  category: Multispectral
+  fingerprints:
+    band_count_in: [1, 7, 8, 9, 10, 11]
+    dtypes_any: ["UInt16", "Int16"]
+    pixel_size_m_range: [15, 60]
+    projection_is_utm: true
+    metadata_keys_any: ["LANDSAT_SCENE_ID", "LANDSAT_PRODUCT_ID"]
+  vote:
+    Landsat89_OLI: 1.0
+    Landsat_class: 0.8
+    Multispectral: 0.5
+
+- id: srtm_dem
+  category: DEM
+  fingerprints:
+    band_count_in: [1]
+    dtypes_any: ["Int16", "Float32"]
+    pixel_size_m_range: [25, 95]
+    stats_min_range: [-500, 50]
+    stats_max_range: [200, 9500]
+  vote:
+    SRTM: 1.0
+    DEM: 0.9
+
+- id: gaofen_vhr
+  category: VHR_Optical
+  fingerprints:
+    band_count_in: [1, 4, 8]
+    dtypes_any: ["UInt16", "Byte"]
+    pixel_size_m_range: [0.3, 4.0]
+    metadata_keys_any_substring: ["RPC_", "satelliteID", "SatelliteID"]
+  vote:
+    Gaofen_VHR: 1.0
+    VHR_Optical: 0.7
+
+- id: viirs_l2
+  category: Multispectral
+  fingerprints:
+    metadata_keys_any: ["VIIRS"]
+    subdataset_pattern: "VIIRS|SVM|SVDNB|VNP"
+  vote:
+    VIIRS_L2: 1.0
+    VIIRS_class: 0.8
+
+- id: netcdf_climate
+  category: Climate_NC
+  fingerprints:
+    driver_in: ["netCDF", "NetCDF"]
+    metadata_value_substring:
+      Conventions: "CF"
+  vote:
+    Climate_NC: 1.0
+    NetCDF_Product: 0.5

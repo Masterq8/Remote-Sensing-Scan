@@ -1,0 +1,6 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+pandas>=2.0
+GDAL>=3.4
+aiofiles>=23.1.0
+

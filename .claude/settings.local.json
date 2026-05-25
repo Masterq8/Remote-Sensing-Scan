@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from backend.main import app; from backend.scan_manager import scan_manager; print\\('routes:'\\); print\\([r.path for r in app.routes if hasattr\\(r, 'path'\\)]\\); print\\('manager pipeline lazy:', scan_manager._pipeline\\)\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
